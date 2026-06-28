@@ -6,17 +6,42 @@
     <title>Behance Clone</title>
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
     <header class="site-header">
       <nav class="main-nav">
         <a href="#" class="logo">Behance</a>
 
         <ul class="nav-links">
-          <li><a href="#" class="active">Explore</a></li>
-          <li><a href="#">Jobs</a></li>
+          <li>
+            <a href="#" class="active">Explore</a>
+          </li>
 
+          <li>
+            <a href="#">Jobs</a>
+          </li>
+
+          <!-- Resources Dropdown -->
           <li class="dropdown">
-            <a href="#">Resources <span class="arrow"></span></a>
+            <a href="#">
+              Resources
+
+              <span class="arrow">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </a>
 
             <ul class="dropdown-menu">
               <li><a href="#">Overview</a></li>
@@ -28,15 +53,53 @@
 
           <li class="divider"></li>
 
-          <li>
-            <a href="#">Hire <span class="arrow">⌄</span></a>
+          <!-- Hire Dropdown -->
+          <li class="dropdown">
+            <a href="#">
+              Hire
+
+              <span class="arrow">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </a>
+
+            <ul class="dropdown-menu hire-menu">
+              <li><a href="#">Hiring Dashboard</a></li>
+              <li><a href="#">Freelancers</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Full-Time Creatives</a></li>
+              <li><a href="#">Hiring on Behance</a></li>
+
+              <li class="dropdown-divider"></li>
+
+              <li><a href="#">Create New Job</a></li>
+            </ul>
           </li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <a href="#" class="trial-btn">Start Free Trial</a>
+        <!-- Trial Button with Tooltip -->
+        <div class="trial-wrapper">
+          <a href="#" class="trial-btn">Start Free Trial</a>
+
+          <div class="tooltip">Try Behance Pro with a 7-day free trial</div>
+        </div>
+
         <a href="#" class="signin-btn">Sign In</a>
+
         <a href="#" class="adobe-logo">
           <span class="adobe-mark">A</span>
           Adobe
