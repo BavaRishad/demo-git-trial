@@ -175,3 +175,71 @@ a {
   font-size: 17px;
   font-weight: 900;
 }
+
+.hero {
+  min-height: 640px;
+  background: #f7f8fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-content {
+  max-width: 1000px;
+}
+
+.hero h1 {
+  font-size: 88px;
+  line-height: 0.95;
+  font-weight: 800;
+  letter-spacing: -2px;
+  color: #191919;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.blue-text {
+  color: #0057ff;
+}
+
+.hero p {
+  max-width: 690px;
+  margin: 28px auto 0;
+  font-size: 26px;
+  line-height: 1.35;
+  color: #222222;
+}
+
+.hero-buttons {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.hire-btn,
+.pro-btn {
+  min-width: 220px;
+  height: 50px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.hire-btn {
+  background: #0057ff;
+  color: #ffffff;
+}
+
+.pro-btn {
+  color: #0057ff;
+  background: #f7faff;
+  border: 1px solid #d8e3f8;
+}
