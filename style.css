@@ -243,3 +243,168 @@ a {
   background: #f7faff;
   border: 1px solid #d8e3f8;
 }
+
+.discover-bar {
+  display: grid;
+  grid-template-columns: 140px 1fr 190px;
+  gap: 18px;
+  align-items: center;
+  padding: 0 30px 30px;
+  background: #f7f8fb;
+}
+
+.filter-btn,
+.recommended-btn {
+  height: 56px;
+  border: 1px solid #e5e5e5;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #111111;
+  font-size: 17px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.recommended-btn {
+  border-color: transparent;
+  background: transparent;
+}
+
+.search-panel {
+  height: 56px;
+  border: 1px solid #e5e5e5;
+  border-radius: 999px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.search-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-left: 26px;
+}
+
+.search-box span {
+  color: #777777;
+  font-size: 22px;
+}
+
+.search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.search-box input::placeholder {
+  color: #6d6d6d;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-right: 16px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.tabs a {
+  min-width: 82px;
+  min-height: 40px;
+  border-radius: 999px;
+  color: #666666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tabs a.selected {
+  color: #111111;
+  border: 1px solid #e5e5e5;
+}
+
+.preview-lines {
+  height: 13px;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  overflow: hidden;
+}
+
+.preview-lines span {
+  height: 3px;
+  background: #111111;
+  border-radius: 10px 10px 0 0;
+}
+
+.preview-lines span:nth-child(2) {
+  background: #6a2a10;
+}
+
+.preview-lines span:nth-child(3) {
+  background: #594b33;
+}
+
+.preview-lines span:nth-child(4) {
+  background: #45264b;
+}
+
+.preview-lines span:nth-child(5) {
+  background: #003247;
+}
+
+.site-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  min-height: 41px;
+  padding: 0 30px;
+  background: rgba(255, 255, 255, 0.96);
+  border-top: 1px solid #e5e5e5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.footer-links a {
+  color: #676767;
+}
+
+.footer-links span {
+  width: 1px;
+  height: 22px;
+  background: #c9c9c9;
+}
+
+.footer-adobe {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: 18px;
+  font-size: 16px;
+  font-weight: 800;
+  color: #111111;
+}
