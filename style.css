@@ -239,6 +239,7 @@ a {
   justify-content: center;
   text-align: center;
   padding: 60px 20px;
+  animation: heroFadeup 1s ease forwards;
 }
 
 .hero-content {
@@ -310,7 +311,16 @@ a {
   background: #f3f7ff;
 }
 
-/* ================= DISCOVER BAR ================= */
+@keyframes heroFadeup {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
 .discover-bar {
   display: grid;
