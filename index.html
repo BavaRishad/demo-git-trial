@@ -5,26 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Behance Clone</title>
     <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <header class="site-header">
       <nav class="main-nav">
-        <a href="#" class="logo">Behance</a>
+        <!-- Mobile Hamburger -->
+        <button class="menu-btn" aria-label="Open Menu">&#9776;</button>
+
+        <!-- Desktop Logo -->
+        <a href="#" class="logo desktop-logo">Behance</a>
+
+        <!-- Mobile Logo -->
+        <a href="#" class="logo mobile-logo">Bē</a>
 
         <ul class="nav-links">
-          <li>
-            <a href="#" class="active">Explore</a>
-          </li>
+          <li><a href="#" class="active">Explore</a></li>
 
-          <li>
-            <a href="#">Jobs</a>
-          </li>
+          <li><a href="#">Jobs</a></li>
 
-          <!-- Resources Dropdown -->
           <li class="dropdown">
             <a href="#">
               Resources
-
               <span class="arrow">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -52,11 +61,9 @@
 
           <li class="divider"></li>
 
-          <!-- Hire Dropdown -->
           <li class="dropdown">
             <a href="#">
               Hire
-
               <span class="arrow">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -90,14 +97,13 @@
       </nav>
 
       <div class="nav-actions">
-        <!-- Trial Button with Tooltip -->
         <div class="trial-wrapper">
-          <a href="#" class="trial-btn">Start Free Trial</a>
+          <a href="#" class="trial-btn"> Start Free Trial </a>
 
           <div class="tooltip">Try Behance Pro with a 7-day free trial</div>
         </div>
 
-        <a href="#" class="signin-btn">Sign In</a>
+        <a href="#" class="signin-btn"> Sign In </a>
 
         <a href="#" class="adobe-logo">
           <span class="adobe-mark">A</span>
